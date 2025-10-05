@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+api-rest-social-network/node_modules
+api-rest-social-network/uploads
+social-network/node_modules
+social-network/dist
+social-network/.env
+api-rest-social-network/.env

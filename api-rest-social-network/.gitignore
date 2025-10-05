@@ -1,0 +1,16 @@
+# Node modules
+node_modules/
+
+# Entorno
+.env
+
+# Logs
+*.log
+
+# Imágenes subidas por usuarios
+src/images/avatars/
+src/images/publications/
+
+# Editor config (opcional)
+.vscode/
+.DS_Store

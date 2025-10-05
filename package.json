@@ -1,0 +1,13 @@
+{
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm:dev:client\" \"npm:dev:server\"",
+    "dev:client": "npm --prefix social-network run dev",
+    "dev:server": "npm --prefix api-rest-social-network run dev",
+    "build": "npm --prefix social-network run build",
+    "start": "npm --prefix api-rest-social-network run start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
